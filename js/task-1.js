@@ -27,6 +27,7 @@ categories.forEach(category => {
     category.style.backgroundColor = 'rgba(246, 246, 254, 1)';
     // category.style.margin = '16px 16px';
     category.style.padding = '16px 16px';
+    category.style.color = '#2E2F42';
 
 });
 
@@ -56,12 +57,11 @@ lists.forEach(list => {
 
 titles.forEach(title => {
     title.style.fontFamily = 'Montserrat, sans-serif';
-    title.style.fontWeight = '600';
     title.style.fontSize = '24px';
     title.style.lineHeight = '32px';
     title.style.margin = '0';
-    title.style.color = '2E2F42';
-    title.style.letterSpacing = '1px';
+    title.style.color = 'rgba(46, 47, 66, 1)';
+    title.style.letterSpacing = '4%';
 
 });
 
